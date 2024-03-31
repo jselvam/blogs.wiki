@@ -1,2 +1,4 @@
+Why use WebP images?
+1: No loss of quality of images (when we convert jpeg,png....etc to WepP)
+2: low image file size (on disk, project and over the network transfer results fast page load)
 WebP vs PNG image format
-![webp-vs-PNG-image-format](https://github.com/jselvam/blogs/assets/15028462/c74142b9-7381-452c-9c70-f03c83789572)
